@@ -1,7 +1,13 @@
 {
     "agents": [
-        "codex"
+        "copilot"
     ],
     "cloud": false,
-    "guidelines": true
+    "skills": [
+        "laravel-best-practices",
+        "livewire-development",
+        "volt-development",
+        "pest-testing",
+        "tailwindcss-development"
+    ]
 }
